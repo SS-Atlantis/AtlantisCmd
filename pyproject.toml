@@ -39,7 +39,6 @@ dependencies = [
     "cookiecutter",
     "f90nml",
     "gitpython",
-    "python-hglib",
     "pyyaml",
 ]
 
@@ -79,7 +78,6 @@ platforms = ["linux-64", "osx-64"]
 [tool.pixi.pypi-dependencies]
 AtlantisCmd = { path = ".", editable = true }
 nemo-cmd = { git = "https://github.com/SalishSeaCast/NEMO-Cmd.git" }
-python-hglib = ">=2.6.2,<3"
 
 [tool.pixi.tasks]
 
