@@ -2,13 +2,13 @@ version: 7
 platforms:
 - name: linux-64
   virtual-packages:
-  - __unix=0
+  - __unix=0=0
   - __linux=4.18
   - __glibc=2.28
   - __archspec=0=x86_64
 - name: osx-64
   virtual-packages:
-  - __unix=0
+  - __unix=0=0
   - __osx=13.0
   - __archspec=0=x86_64
 environments:
@@ -884,7 +884,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.0-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
       osx-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
@@ -953,7 +953,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/yaml-0.2.7-h5a9b756_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zstd-1.6.0-h7710f1d_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
   dev:
     channels:
@@ -1121,7 +1121,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/virtualenv-21.15.14-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
       osx-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
@@ -1261,7 +1261,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/yaml-0.2.7-h5a9b756_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zstd-1.6.0-h7710f1d_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
   docs:
     channels:
@@ -1383,7 +1383,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.0-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/64/71/c89e7709a0d4f93af1848e9855112299a820b470d84f917b4dd5998bdd07/readthedocs_sphinx_ext-2.2.5-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a0/5f/8258106ce24cfcb92134de904905a3118574a8b205c2a135301751797ec3/commonmark-0.9.2-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c6/77/ed589c75db5d02a77a1d5d2d9abc63f29676467d396c64277f98b50b79c2/recommonmark-0.7.1-py2.py3-none-any.whl
@@ -1491,7 +1491,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zlib-ng-2.3.3-h646e873_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zstd-1.6.0-h7710f1d_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/64/71/c89e7709a0d4f93af1848e9855112299a820b470d84f917b4dd5998bdd07/readthedocs_sphinx_ext-2.2.5-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a0/5f/8258106ce24cfcb92134de904905a3118574a8b205c2a135301751797ec3/commonmark-0.9.2-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c6/77/ed589c75db5d02a77a1d5d2d9abc63f29676467d396c64277f98b50b79c2/recommonmark-0.7.1-py2.py3-none-any.whl
@@ -1594,7 +1594,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.0-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
       osx-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
@@ -1673,7 +1673,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/yaml-0.2.7-h5a9b756_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zstd-1.6.0-h7710f1d_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
   test-py314:
     channels:
@@ -1773,7 +1773,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.0-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
       osx-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
@@ -1852,7 +1852,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/yaml-0.2.7-h5a9b756_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/zstd-1.6.0-h7710f1d_0.conda
       - pypi: ./
-      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+      - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
       - pypi: https://files.pythonhosted.org/packages/fb/11/1cfa47d5e2aa45f6a803fcdf4484f8255383221ccb2f521d9010afca0d8d/python-hglib-2.6.2.tar.gz
 packages:
 - conda: https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
@@ -12618,16 +12618,15 @@ packages:
   - python-hglib
   - pyyaml
   requires_python: '>=3.12'
-- pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#222d1b4d16a99866d5b91dd3f40207947e1d0bc9
+- pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
   name: nemo-cmd
-  version: 26.3.dev0
+  version: 27.1.dev0
   requires_dist:
   - arrow
   - attrs
   - cliff
   - f90nml
   - gitpython
-  - python-hglib
   - pyyaml
   requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/64/71/c89e7709a0d4f93af1848e9855112299a820b470d84f917b4dd5998bdd07/readthedocs_sphinx_ext-2.2.5-py2.py3-none-any.whl
