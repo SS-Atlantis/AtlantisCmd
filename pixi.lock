@@ -12606,7 +12606,7 @@ packages:
   - f90nml
   - gitpython
   - pyyaml
-  requires_python: '>=3.12'
+  requires_python: '>=3.14'
 - pypi: git+https://github.com/SalishSeaCast/NEMO-Cmd.git#85279d2bcb1cb90bcdeb1613102a75e01f4d68c4
   name: nemo-cmd
   version: 27.1.dev0
