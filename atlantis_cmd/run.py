@@ -286,18 +286,21 @@ def _record_vcs_revisions(run_desc, tmp_run_dir):
     """
     if "vcs revisions" not in run_desc:
         return
-    vcs_funcs = {
-        "git": nemo_cmd.prepare.get_git_revision,
-        "hg": nemo_cmd.prepare.get_hg_revision,
-    }
     vcs_tools = nemo_cmd.prepare.get_run_desc_value(
         run_desc, ("vcs revisions",), run_dir=tmp_run_dir
     )
     for vcs_tool in vcs_tools:
+        if vcs_tool != "git":
+            logger.error(
+                f'Unsupported VCS tool "{vcs_tool}" in "vcs revisions" section - '
+                f"only git is supported"
+            )
+            nemo_cmd.prepare.remove_run_dir(tmp_run_dir)
+            raise SystemExit(2)
         repos = nemo_cmd.prepare.get_run_desc_value(
             run_desc, ("vcs revisions", vcs_tool), run_dir=tmp_run_dir
         )
         for repo in repos:
             nemo_cmd.prepare.write_repo_rev_file(
-                Path(repo), tmp_run_dir, vcs_funcs[vcs_tool]
+                Path(repo), tmp_run_dir, nemo_cmd.prepare.get_git_revision
             )

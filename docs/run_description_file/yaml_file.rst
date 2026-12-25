@@ -315,16 +315,14 @@ An example :kbd:`vcs revisions` section:
         - /ocean/$USER/Atlantis/salish-sea-atlantis-model/
         - /ocean/$USER/Atlantis/AtlantisCmd/
 
-The sub-section key(s)
+The sub-section key
 (:kbd:`git` above)
-are the names of the version control tools to use for the repositories listed below them.
-At present only Git
+is the name of the version control tool to use for the repositories listed below it.
+Only Git
 (:kbd:`git`)
-and Mercurial
-(:kbd:`hg`)
-are supported.
+is supported.
 
-The paths listed under the version control tool keys are the repositories of which the revision and status will be recorded.
+The paths listed under the version control tool key are the repositories of which the revision and status will be recorded.
 
 The repository paths may be relative or absolute,
 and may contain :kbd:`~` or :envvar:`$HOME` as alternative spellings of the user's home directory,
